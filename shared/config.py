@@ -15,10 +15,12 @@ TIMEZONE = "America/Sao_Paulo"
 VOICE = "pt-BR-ThalitaMultilingualNeural"  # edge-tts, native pt-BR female; never change mid-week
 VOICE_RATE = "+8%"  # inside sentences only; the pauses between sentences keep their length
 # Voices a reel may pick with its "voice" field (owner, 2026-10-28: vary the voices). Short name -> edge-tts voice.
+# Only native pt-BR voices: the French and English multilingual ones (Remy, Brian) read short Portuguese sentences
+# with a foreign accent or in the wrong language (owner, 2026-12-03).
 VOICES = {
     "thalita": "pt-BR-ThalitaMultilingualNeural",
-    "remy": "fr-FR-RemyMultilingualNeural",
-    "brian": "en-US-BrianMultilingualNeural",
+    "antonio": "pt-BR-AntonioNeural",
+    "francisca": "pt-BR-FranciscaNeural",
 }
 
 
