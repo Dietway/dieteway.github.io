@@ -973,5 +973,284 @@
         "story_error": "HTTP 400: Media ID is not available"
       }
     }
+  },
+  {
+    "id": "2026-12-03-r1",
+    "type": "reel",
+    "scheduled_at": "2026-12-03T12:00:00-03:00",
+    "caption": "A Dietway não conversa como uma pessoa e não substitui a sua recepção. Ela atende por um menu que você monta, cuida do repetitivo e passa o resto para a equipe, no mesmo número que você já usa. Quantas você acertou: 0, 1, 2 ou 3?\n\n#whatsappbusiness #atendimentoaocliente #empreendedorismo #pequenosnegocios",
+    "media": [
+      "reel.mp4",
+      "cover.jpg",
+      "story.mp4"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-a1",
+    "type": "anuncio",
+    "scheduled_at": "2026-12-03T19:00:00-03:00",
+    "caption": "O cliente quer marcar agora, mas você só consegue responder amanhã. Com a Dietway, o menu responde a qualquer hora, manda o link da sua agenda e o horário fica reservado no clique. Teste grátis, sem cartão: link na bio. A que horas chega a última mensagem do seu dia?\n\n#whatsappbusiness #agendamentoonline #atendimentoaocliente",
+    "media": [
+      "slide-01.jpg",
+      "story.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-r2",
+    "type": "reel",
+    "scheduled_at": "2026-12-04T12:00:00-03:00",
+    "caption": "Ninguém some do nada: a conversa desce na lista e fica esquecida. Na Dietway, cada conversa vira um cartão no funil, com o histórico do cliente, e o lembrete sai com um clique. Teste grátis, sem cartão: link na bio. Quantas conversas paradas tem no seu WhatsApp agora?\n\n#whatsappbusiness #funildevendas #atendimentoaocliente #pequenosnegocios",
+    "media": [
+      "reel.mp4",
+      "cover.jpg",
+      "story.mp4"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-c1",
+    "type": "carousel",
+    "scheduled_at": "2026-12-04T19:00:00-03:00",
+    "caption": "Um bom menu de WhatsApp responde o repetitivo e leva o resto para uma pessoa. Salve as 5 opções que não podem faltar e confira o seu. Qual delas falta no seu atendimento?\n\n#whatsappbusiness #atendimentoaocliente #gestaodenegocios #dicasdeempreendedorismo",
+    "media": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg",
+      "story.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-r3",
+    "type": "reel",
+    "scheduled_at": "2026-12-05T12:00:00-03:00",
+    "caption": "Quanto custa, onde fica, tem horário: a mesma pergunta o dia inteiro. No menu da Dietway, o cliente escolhe a opção e lê o seu texto, recebe o link da agenda ou fala com a equipe. Qual pergunta você mais responde no seu WhatsApp?\n\n#whatsappbusiness #esteticaebeleza #atendimentoaocliente #produtividade",
+    "media": [
+      "reel.mp4",
+      "cover.jpg",
+      "story.mp4"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-w1",
+    "type": "chat",
+    "scheduled_at": "2026-12-05T19:00:00-03:00",
+    "caption": "Cliente chamou às 21h14. O menu respondeu, mandou o link da agenda e o horário ficou reservado no clique, sem ninguém da equipe digitar. Teste grátis, sem cartão: link na bio. A que horas chega o último pedido de horário no seu WhatsApp?\n\n#whatsappbusiness #agendamentoonline #esteticaebeleza",
+    "media": [
+      "slide-01.jpg",
+      "story.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-r4",
+    "type": "reel",
+    "scheduled_at": "2026-12-06T12:00:00-03:00",
+    "caption": "Não. Na Dietway você usa o número que já tem e continua no app WhatsApp Business no celular; a API atende ao mesmo tempo, pela conexão oficial com provedor verificado pela Meta. Qual é a sua maior dúvida antes de automatizar o WhatsApp?\n\n#whatsappbusiness #whatsappapi #empreendedorismo #pequenosnegocios",
+    "media": [
+      "reel.mp4",
+      "cover.jpg",
+      "story.mp4"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-c2",
+    "type": "carousel",
+    "scheduled_at": "2026-12-06T19:00:00-03:00",
+    "caption": "Cliente chama, o menu resolve o repetitivo, a equipe recebe o resto com contexto e tudo fica no painel. É assim que a Dietway transforma o WhatsApp em operação. Em qual etapa o seu atendimento trava hoje?\n\n#whatsappbusiness #gestaodenegocios #atendimentoaocliente #crm",
+    "media": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "story.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-r5",
+    "type": "reel",
+    "scheduled_at": "2026-12-07T12:00:00-03:00",
+    "caption": "Agenda de cada um num lugar, produto que acaba sem ninguém ver e comissão calculada de cabeça no fim do dia. No plano Escala da Dietway: agenda por profissional, estoque com baixa na venda, comissão por profissional e fechamento de caixa. Qual dessas horas mais pesa no seu dia?\n\n#salaodebeleza #gestaodesalao #gestaodenegocios #empreendedorismo",
+    "media": [
+      "reel.mp4",
+      "cover.jpg",
+      "story.mp4"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-a2",
+    "type": "anuncio",
+    "scheduled_at": "2026-12-07T19:00:00-03:00",
+    "caption": "Na Dietway a equipe não tem limite de usuários e o preço é fixo, sem cobrança por atendimento e sem taxa de instalação. Cada pessoa entra no painel com o acesso que precisa. Teste grátis, sem cartão: link na bio. Quantas pessoas respondem o WhatsApp do seu negócio?\n\n#whatsappbusiness #gestaodeequipe #pequenosnegocios",
+    "media": [
+      "slide-01.jpg",
+      "story.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-r6",
+    "type": "reel",
+    "scheduled_at": "2026-12-08T12:00:00-03:00",
+    "caption": "Sem lembrete, a falta só aparece na hora. Com o lembrete de véspera da Dietway, a mensagem sai sozinha e o cliente confirma ali mesmo; no plano Organiza, o lembrete sai com um clique. Teste grátis, sem cartão: link na bio. Quantos horários vazios você teve este mês?\n\n#agendamentoonline #clinicadeestetica #consultorio #whatsappbusiness",
+    "media": [
+      "reel.mp4",
+      "cover.jpg",
+      "story.mp4"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-c3",
+    "type": "carousel",
+    "scheduled_at": "2026-12-08T19:00:00-03:00",
+    "caption": "Antes de colocar um bot no WhatsApp, vale saber o que ele pode dizer em seu nome. Na Dietway, as regras estão no código: só o menu que você definiu, horário pelo link e o que sai do menu vai para a equipe. Qual dessas regras mais importa no seu negócio?\n\n#whatsappbusiness #lgpd #atendimentoaocliente #nutricionista",
+    "media": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg",
+      "story.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-r7",
+    "type": "reel",
+    "scheduled_at": "2026-12-09T12:00:00-03:00",
+    "caption": "22h47, alguém quer marcar. A, B ou C? Na Dietway, o menu atende a qualquer hora, manda o link da sua agenda e o horário fica reservado no clique. Comente a sua letra antes de ver a resposta!\n\n#whatsappbusiness #agendamentoonline #atendimentoaocliente #empreendedorismo",
+    "media": [
+      "reel.mp4",
+      "cover.jpg",
+      "story.mp4"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-w2",
+    "type": "chat",
+    "scheduled_at": "2026-12-09T19:00:00-03:00",
+    "caption": "Quando a mensagem não bate com nenhuma opção, o bot pede para escolher uma. Na segunda vez, avisa e passa a conversa inteira para a equipe. Ninguém fica preso num robô. Que pergunta fora do comum chega no seu WhatsApp?\n\n#whatsappbusiness #atendimentoaocliente #clinica",
+    "media": [
+      "slide-01.jpg",
+      "story.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
   }
 ]

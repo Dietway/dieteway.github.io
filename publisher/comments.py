@@ -18,8 +18,8 @@ from shared.timeutil import now_local, parse_time
 
 # Texts come from content/product.json (teste-gratis, fale-conosco, trial_url): never promise anything else here.
 REPLIES = {
-    "agenda": ("Oi! Como prometido: dá para testar a assistente no seu WhatsApp por 7 dias grátis, sem fidelidade e "
-               "sem taxa de instalação. Comece por aqui: https://dietway.com.br/ Se quiser ver ela atendendo antes "
+    "agenda": ("Oi! Como prometido: dá para testar grátis, sem cartão de crédito e sem taxa de instalação. Você cria a "
+               "conta, conecta o seu número e monta o menu: https://dietway.com.br/ Se quiser tirar dúvidas antes "
                "de decidir, fale com a equipe pelo WhatsApp no mesmo link."),
 }
 REPLY_WINDOW = timedelta(days=7)  # Instagram refuses private replies to older comments
