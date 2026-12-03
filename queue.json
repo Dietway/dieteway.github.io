@@ -1013,6 +1013,25 @@
     }
   },
   {
+    "id": "extra-2026-12-03-r1",
+    "type": "reel",
+    "scheduled_at": "2026-12-03T21:00:00-03:00",
+    "caption": "A Dietway não conversa como uma pessoa e não substitui a sua recepção. Ela atende por um menu que você monta, cuida do repetitivo e passa o resto para a equipe, no mesmo número que você já usa. Quantas você acertou: 0, 1, 2 ou 3?\n\n#whatsappbusiness #atendimentoaocliente #empreendedorismo #pequenosnegocios",
+    "media": [
+      "reel.mp4",
+      "cover.jpg",
+      "story.mp4"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
     "id": "2026-12-03-r2",
     "type": "reel",
     "scheduled_at": "2026-12-04T12:00:00-03:00",
