@@ -986,10 +986,11 @@
     ],
     "platforms": {
       "instagram": {
-        "status": "pending",
+        "status": "published",
         "attempts": 2,
-        "published_id": null,
-        "last_error": "2026-12-03-r1: container 18117829976128607 not ready after 600s"
+        "published_id": "17909080047351249",
+        "last_error": null,
+        "story_id": "18160471183534447"
       }
     }
   },
