@@ -987,9 +987,9 @@
     "platforms": {
       "instagram": {
         "status": "pending",
-        "attempts": 1,
+        "attempts": 2,
         "published_id": null,
-        "last_error": "2026-12-03-r1: container 18117828569128607 not ready after 600s"
+        "last_error": "2026-12-03-r1: container 18117829976128607 not ready after 600s"
       }
     }
   },
