@@ -39,10 +39,15 @@ def _select(queue, now, only) -> list[dict]:
     return due_entries(queue, "instagram", now)
 
 
+def is_video(entry: dict) -> bool:
+    """By the media, not the type: a meme (generator/render_meme.py) is a reel or a single image."""
+    return entry["media"][0].endswith(".mp4")
+
+
 def _publish(client, entry, urls) -> str:
-    if entry["type"] == "reel":
+    if is_video(entry):
         return client.publish_reel(urls[0], entry["caption"], *urls[1:2])  # urls[1]: cover.jpg, if any
-    if entry["type"] in ("chat", "anuncio"):
+    if len(urls) == 1:
         return client.publish_image(urls[0], entry["caption"])
     return client.publish_carousel(urls, entry["caption"])
 
@@ -89,7 +94,7 @@ def _share_to_story(client, entry, url, log) -> None:
     failure never touches the post's status, so the post is never republished because of it."""
     state = entry["platforms"]["instagram"]
     try:
-        state["story_id"] = client.publish_story(url, video=entry["type"] == "reel")
+        state["story_id"] = client.publish_story(url, video=url.endswith(".mp4"))
         log(f"story {entry['id']} -> {state['story_id']}")
     except InstagramError as exc:
         if exc.code == TOKEN_ERROR_CODE:
