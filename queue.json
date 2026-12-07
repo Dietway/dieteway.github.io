@@ -1281,5 +1281,280 @@
         "last_error": null
       }
     }
+  },
+  {
+    "id": "2026-12-10-r1",
+    "type": "reel",
+    "scheduled_at": "2026-12-10T12:00:00-03:00",
+    "caption": "Agenda de nutricionista pelo WhatsApp: um dia inteiro respondendo paciente, do café às 23h. Com um menu, a paciente marca pelo link e a dúvida técnica chega para você no painel. Em que horário chega a última mensagem do seu dia? Cena de abertura gerada com IA.\n\n#nutricionista #nutricao #consultoriodenutricao #nutriempreendedora",
+    "media": [
+      "reel.mp4",
+      "cover.jpg",
+      "story.mp4"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-10-c1",
+    "type": "carousel",
+    "scheduled_at": "2026-12-10T19:00:00-03:00",
+    "caption": "A Lívia respondia paciente até de madrugada e ainda perdia horário. Até montar um menu no WhatsApp: agenda por link, o texto dela e o resto indo para o painel. Comente AGENDA que eu te mando o link no direct. Personagens fictícios, ilustração gerada com IA.\n\n#nutricionista #nutricao #consultoriodenutricao #nutriempreendedora",
+    "media": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "story.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-10-m1",
+    "type": "meme",
+    "scheduled_at": "2026-12-11T12:00:00-03:00",
+    "caption": "Nutri, confessa: a mesma pergunta, o dia inteiro. Comenta aqui o seu número de hoje. Cena gerada com IA.\n\n#nutricionista #nutricao #consultoriodenutricao",
+    "media": [
+      "reel.mp4",
+      "cover.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-10-m4",
+    "type": "meme",
+    "scheduled_at": "2026-12-11T19:00:00-03:00",
+    "caption": "Nutri, confessa: sim ou não? Responde aqui embaixo. Cena gerada com IA.\n\n#nutricionista #nutricao #consultoriodenutricao",
+    "media": [
+      "slide-01.jpg",
+      "story.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-10-r2",
+    "type": "reel",
+    "scheduled_at": "2026-12-12T12:00:00-03:00",
+    "caption": "Bot no WhatsApp de nutricionista e a Resolução CFN 856/2026: tecnologia como apoio pode; IA atendendo no seu lugar, não. Na Dietway, o menu faz só o administrativo e registra tudo o que envia em seu nome; dieta, suplemento e exame ficam com você. Quantas você acertou: 0, 1, 2 ou 3?\n\n#nutricionista #nutricao #consultoriodenutricao #nutriempreendedora #cfn",
+    "media": [
+      "reel.mp4",
+      "cover.jpg",
+      "story.mp4"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-10-w1",
+    "type": "chat",
+    "scheduled_at": "2026-12-12T19:00:00-03:00",
+    "caption": "Paciente pediu para remarcar às 22h41. O menu mandou o link da agenda e o novo horário ficou reservado no clique, sem a nutri digitar nada. Teste grátis, sem cartão: link na bio. Quantas remarcações você faz à mão por semana?\n\n#nutricionista #nutricao #consultoriodenutricao",
+    "media": [
+      "slide-01.jpg",
+      "story.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-10-m2",
+    "type": "meme",
+    "scheduled_at": "2026-12-13T12:00:00-03:00",
+    "caption": "Toda nutri já viveu (ou vai viver). Marca aqui a colega que já passou por isso. Cena gerada com IA.\n\n#nutricionista #nutricao #consultoriodenutricao",
+    "media": [
+      "reel.mp4",
+      "cover.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-10-c2",
+    "type": "carousel",
+    "scheduled_at": "2026-12-13T19:00:00-03:00",
+    "caption": "Paciente perguntou de suplemento num sábado às 23h. O menu não respondeu: passou a conversa para a nutri, que viu tudo na segunda. Dieta fica com quem entende. Comente AGENDA que eu te mando o link no direct. Personagens fictícios, ilustração gerada com IA.\n\n#nutricionista #nutricao #consultoriodenutricao #nutriempreendedora",
+    "media": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "story.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-10-r3",
+    "type": "reel",
+    "scheduled_at": "2026-12-14T12:00:00-03:00",
+    "caption": "Agendamento online para nutricionista pelo WhatsApp: a paciente escolhe o horário pelo link, a qualquer hora, e de manhã o retorno já está na agenda. Quantas mensagens chegam no seu WhatsApp depois das 22h? Cena de abertura gerada com IA.\n\n#nutricionista #nutricao #consultoriodenutricao #nutriempreendedora",
+    "media": [
+      "reel.mp4",
+      "cover.jpg",
+      "story.mp4"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-10-a1",
+    "type": "anuncio",
+    "scheduled_at": "2026-12-14T19:00:00-03:00",
+    "caption": "Retorno que ninguém lembrou é paciente que não volta. Na Dietway, cada conversa vira um cartão no funil, com histórico, e o lembrete sai com um clique. Teste grátis, sem cartão: link na bio. Quantos retornos você acha que perdeu este mês?\n\n#nutricionista #nutricao #consultoriodenutricao",
+    "media": [
+      "slide-01.jpg",
+      "story.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-10-m3",
+    "type": "meme",
+    "scheduled_at": "2026-12-15T12:00:00-03:00",
+    "caption": "POV de toda nutri no domingo à noite. Até que horas você responde paciente? Cena gerada com IA.\n\n#nutricionista #nutricao #consultoriodenutricao",
+    "media": [
+      "reel.mp4",
+      "cover.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-10-c3",
+    "type": "carousel",
+    "scheduled_at": "2026-12-15T19:00:00-03:00",
+    "caption": "Respostas prontas para o WhatsApp do consultório de nutrição: marcar, endereço ou online, primeira consulta, remarcar e falar com a nutri. Salve e escreva as suas. Qual dessas você mais responde? Foto da capa gerada com IA.\n\n#nutricionista #nutricao #consultoriodenutricao #nutriempreendedora",
+    "media": [
+      "slide-01.jpg",
+      "slide-02.jpg",
+      "slide-03.jpg",
+      "slide-04.jpg",
+      "slide-05.jpg",
+      "slide-06.jpg",
+      "slide-07.jpg",
+      "slide-08.jpg",
+      "story.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-10-r4",
+    "type": "reel",
+    "scheduled_at": "2026-12-16T12:00:00-03:00",
+    "caption": "Menu de WhatsApp para consultório de nutrição, pronto para copiar: marcar consulta, primeira consulta, endereço ou online e falar com a nutri. Na Dietway você monta sem programar, com o seu texto e no seu número. Que opção você colocaria no seu menu?\n\n#nutricionista #nutricao #consultoriodenutricao #nutriempreendedora",
+    "media": [
+      "reel.mp4",
+      "cover.jpg",
+      "story.mp4"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
+    "id": "2026-12-10-m5",
+    "type": "meme",
+    "scheduled_at": "2026-12-16T19:00:00-03:00",
+    "caption": "Seja sincera: comenta o número que aparece aí agora. Cena gerada com IA.\n\n#nutricionista #nutricao #consultoriodenutricao",
+    "media": [
+      "slide-01.jpg",
+      "story.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
   }
 ]
