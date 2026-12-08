@@ -1240,10 +1240,11 @@
     ],
     "platforms": {
       "instagram": {
-        "status": "pending",
+        "status": "published",
         "attempts": 1,
-        "published_id": null,
-        "last_error": "2026-12-03-c3: HTTP 400: Media ID is not available"
+        "published_id": "18112622450305966",
+        "last_error": null,
+        "story_id": "17900888763415601"
       }
     }
   },
