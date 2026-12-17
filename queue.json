@@ -1613,10 +1613,11 @@
     ],
     "platforms": {
       "instagram": {
-        "status": "pending",
+        "status": "published",
         "attempts": 0,
-        "published_id": null,
-        "last_error": null
+        "published_id": "18235661593332161",
+        "last_error": null,
+        "story_id": "17984568261137384"
       }
     }
   },
