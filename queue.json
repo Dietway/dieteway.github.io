@@ -1792,10 +1792,11 @@
     ],
     "platforms": {
       "instagram": {
-        "status": "pending",
+        "status": "published",
         "attempts": 0,
-        "published_id": null,
-        "last_error": null
+        "published_id": "17924884305533875",
+        "last_error": null,
+        "story_id": "18221699260363817"
       }
     }
   },
