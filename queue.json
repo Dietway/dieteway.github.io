@@ -1857,10 +1857,11 @@
     ],
     "platforms": {
       "instagram": {
-        "status": "pending",
+        "status": "published",
         "attempts": 0,
-        "published_id": null,
-        "last_error": null
+        "published_id": "17884945527553684",
+        "last_error": null,
+        "story_id": "17928476553451214"
       }
     }
   },
