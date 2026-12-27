@@ -1998,10 +1998,11 @@
     ],
     "platforms": {
       "instagram": {
-        "status": "pending",
+        "status": "published",
         "attempts": 0,
-        "published_id": null,
-        "last_error": null
+        "published_id": "18066495785546121",
+        "last_error": null,
+        "story_id": "18025560611950931"
       }
     }
   },
