@@ -2081,10 +2081,11 @@
     ],
     "platforms": {
       "instagram": {
-        "status": "pending",
+        "status": "published",
         "attempts": 0,
-        "published_id": null,
-        "last_error": null
+        "published_id": "18086408990385503",
+        "last_error": null,
+        "story_id": "18121546228831086"
       }
     }
   },
