@@ -2155,6 +2155,25 @@
     }
   },
   {
+    "id": "extra-2026-12-31-r1",
+    "type": "reel",
+    "scheduled_at": "2026-12-31T12:00:00-03:00",
+    "caption": "Promessas de ano novo para nutricionista: parar de repetir a mesma resposta no WhatsApp, marcar consulta pelo link da agenda e lembrar a paciente com um clique. Na Dietway, o menu responde com o seu texto e o resto chega para a equipe. Qual é a sua promessa para 2027?\n\n#nutricionista #nutricao #consultoriodenutricao #nutriempreendedora",
+    "media": [
+      "reel.mp4",
+      "cover.jpg",
+      "story.mp4"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
+  },
+  {
     "id": "extra-2026-12-31-a1",
     "type": "anuncio",
     "scheduled_at": "2026-12-31T19:00:00-03:00",
