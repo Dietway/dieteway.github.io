@@ -2153,5 +2153,23 @@
         "story_id": "18186779983428717"
       }
     }
+  },
+  {
+    "id": "extra-2026-12-31-a1",
+    "type": "anuncio",
+    "scheduled_at": "2026-12-31T19:00:00-03:00",
+    "caption": "WhatsApp do consultório de nutrição na virada do ano: a paciente chama a qualquer hora, o menu mostra os caminhos e manda o link da agenda. O que precisa de você espera no painel, com a conversa inteira. Teste grátis, sem cartão: link na bio. Você vai silenciar o celular hoje à noite?\n\n#nutricionista #nutricao #consultoriodenutricao #nutriempreendedora",
+    "media": [
+      "slide-01.jpg",
+      "story.jpg"
+    ],
+    "platforms": {
+      "instagram": {
+        "status": "pending",
+        "attempts": 0,
+        "published_id": null,
+        "last_error": null
+      }
+    }
   }
 ]
