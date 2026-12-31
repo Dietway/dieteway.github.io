@@ -2186,9 +2186,9 @@
     "platforms": {
       "instagram": {
         "status": "pending",
-        "attempts": 0,
+        "attempts": 1,
         "published_id": null,
-        "last_error": null
+        "last_error": "extra-2026-12-31-a1: HTTP 400: Media ID is not available"
       }
     }
   },
