@@ -2205,10 +2205,11 @@
     ],
     "platforms": {
       "instagram": {
-        "status": "pending",
+        "status": "published",
         "attempts": 0,
-        "published_id": null,
-        "last_error": null
+        "published_id": "17943266478409691",
+        "last_error": null,
+        "story_id": "18184501471381849"
       }
     }
   },
